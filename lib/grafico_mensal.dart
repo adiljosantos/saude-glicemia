@@ -143,7 +143,7 @@ class _DailyChartPageState extends State<DailyChartPage> {
                       ),
                       HorizontalLine(
                         y: 250,
-                        color: Colors.amber.withOpacity(0.8),
+                        color: Colors.amber.withValues(alpha: 0.8),
                         strokeWidth: 2,
                         dashArray: [5, 5],
                         label: HorizontalLineLabel(
@@ -155,7 +155,7 @@ class _DailyChartPageState extends State<DailyChartPage> {
                       ),
                       HorizontalLine(
                         y: 300,
-                        color: const Color.fromARGB(255, 255, 7, 7).withOpacity(0.8),
+                        color: const Color.fromARGB(255, 255, 7, 7).withValues(alpha: 0.8),
                         strokeWidth: 2,
                         dashArray: [5, 5],
                         label: HorizontalLineLabel(
